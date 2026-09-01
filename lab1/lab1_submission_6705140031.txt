@@ -1,0 +1,19 @@
+===BEGIN LAB1 SUBMISSION===
+student_id: 6705140031
+timestamp: 2026-09-01T07:28:38Z
+hostname: ubuntu
+---[user: getent passwd]---
+june939:x:1001:1002::/home/june939:/bin/sh
+---[group: getent group]---
+research:x:1001:june939
+---[user-in-group: id]---
+uid=1001(june939) gid=1002(june939) groups=1002(june939),1001(research)
+---[file stat: home file mode/owner]---
+/home/june939/report_3516.txt mode=740 owner=root group=root
+---[sshd effective config]---
+port 2577
+permitrootlogin no
+passwordauthentication no
+---[integrity]---
+sshd_sha256: 8f61b91f3270df2f4523e1322ce68bdf22070024643fe5f39e10c049f70761a0
+===END LAB1 SUBMISSION===
