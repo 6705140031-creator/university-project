@@ -1,0 +1,1 @@
+NOTE: I forgot to upload regularly and I have to research and ask around to recreate most of them. Therefore, I determine these uploads as backup general and only check when I didn't upload directly at teacher asked places in the Line group. Thank you and have a nice day and also sorry for your inconvenient.
